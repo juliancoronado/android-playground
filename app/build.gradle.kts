@@ -52,6 +52,7 @@ dependencies {
     implementation(libs.androidx.compose.material3)
     // manually added these:
     implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.datastore.preferences)
     // -
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
